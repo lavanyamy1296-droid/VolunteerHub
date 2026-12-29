@@ -1,0 +1,41 @@
+[
+  {
+    "id": "demo1",
+    "title": "Weekend Lake Cleanup",
+    "organization": "Green Bengaluru Collective",
+    "category": "Environment",
+    "location": "Ulsoor Lake, Bengaluru",
+    "date": "2027-01-10",
+    "time": "8:00 AM",
+    "spots": 20,
+    "description": "Help collect litter and make the lakeside cleaner and safer for everyone.",
+    "skills": "No experience needed",
+    "createdAt": "2026-12-29T00:00:00.000Z"
+  },
+  {
+    "id": "demo2",
+    "title": "Read Together",
+    "organization": "Little Readers Foundation",
+    "category": "Education",
+    "location": "Indiranagar, Bengaluru",
+    "date": "2027-01-12",
+    "time": "10:00 AM",
+    "spots": 8,
+    "description": "Read stories and help children practise reading.",
+    "skills": "Enjoys working with children",
+    "createdAt": "2026-12-29T00:00:00.000Z"
+  },
+  {
+    "id": "demo3",
+    "title": "Community Food Packing",
+    "organization": "Share A Meal",
+    "category": "Community",
+    "location": "Jayanagar, Bengaluru",
+    "date": "2027-01-15",
+    "time": "9:30 AM",
+    "spots": 15,
+    "description": "Pack grocery kits for families who need extra support.",
+    "skills": "Teamwork",
+    "createdAt": "2026-12-29T00:00:00.000Z"
+  }
+]

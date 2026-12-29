@@ -1,0 +1,9 @@
+{
+  "name": "volunteerhub",
+  "version": "1.0.0",
+  "description": "Community volunteering opportunity board",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
